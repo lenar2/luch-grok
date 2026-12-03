@@ -1,0 +1,14 @@
+{
+  "name": "luch",
+  "version": "0.1.8",
+  "description": "Connect Grok Build to the LUCH account you authorize. Inspect permitted pages, files and paired devices through LUCH's hosted OAuth MCP. Installing the plugin does not grant access to anyone else's devices.",
+  "author": {
+    "name": "Lenar Salimov",
+    "url": "https://luchone.com/"
+  },
+  "homepage": "https://luchone.com/",
+  "repository": "https://github.com/lenar2/luch-grok",
+  "license": "Apache-2.0",
+  "keywords": ["luch", "luch mcp", "luch device"],
+  "logo": "assets/luch-plugin-B-128.png"
+}

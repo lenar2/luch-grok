@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "luch": {
+      "type": "http",
+      "url": "https://luch.lenarsalimov.ru/luch/core/mcp"
+    }
+  }
+}
