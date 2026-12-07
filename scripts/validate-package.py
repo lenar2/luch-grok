@@ -46,6 +46,7 @@ SKILLS = [
     "luch-research-intelligence",
     "luch-revenue-operations",
     "luch-safety",
+    "luch-school-curator",
     "luch-server",
     "luch-services",
     "luch-tabs",
