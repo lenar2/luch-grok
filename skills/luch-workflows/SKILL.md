@@ -13,3 +13,35 @@ When the user asks for a whole workflow (find, compare, fill, verify and report)
 5. Verify actual result with independent read-back; return the state PASS/FAIL/PARTIAL/UNKNOWN without inventing confirmations or agent workers.
 6. Release isolated browser and ephemeral credentials/resources; retain only user-requested artifacts.
 Consequential actions require user approval. The future paid LUCH-managed agent execution service is NOT part of the free MCP skill itself and is not yet launched.
+
+## Resume a business task at its last verified step
+
+For «Проверь оплату клиента, найди доступ к курсу и подготовь ответ», combine the linked-service skill with the relevant inbox or school skill when available. Bind the school account, order reference and conversation first. Read payment and enrollment records from their respective sources. Make one draft reflecting the two observed states. A paid order with missing course access calls for an accurate draft and the requested follow-up.
+
+Keep a short checkpoint per dependent step: source reference, observed state, next operation and any resulting ID. When a channel changes or a response is lost, resume from those references within the same account. Check whether the draft already exists before creating another. Finish with the payment state, access state and draft location. Include a delivery receipt only if sending was requested and the provider supplies one.
+
+---
+
+## Extended professional playbook (RU)
+# Многошаговые поручения / luch-workflows
+
+## Когда применять
+Complete a multi-step goal across existing services, preserving task identity and receipts.
+Ключевые намерения (RU/EN): многошаговая задача, сделай полностью, сквозной процесс, workflow, end to end, multi step.
+
+## Профессиональный порядок работы
+1. Определить конечный результат, исходные данные и зависимости; выделить только действительно независимые шаги.
+2. Подобрать один-два доменных навыка и доступные операции, а не загружать весь каталог.
+3. Выполнять зависимые шаги в правильном порядке, параллелить независимые при измеримой пользе.
+4. Связать внешние ID, сохранить черновик/квитанцию и не терять исходное поручение при смене интерфейса.
+5. При неопределённом результате проверить исходный ID и факт в провайдере до повторения.
+6. Остановиться, когда результат подтверждён, или передать конкретный оставшийся блокер и доступную часть.
+
+## Конечный результат
+Единый конечный результат, данные источников и история выполненных действий.
+
+## Проверка качества
+Прерывание и восстановление одного задания, отсутствие повторной внешней операции, одно и то же состояние на двух интерфейсах.
+
+## Общий принцип
+Сначала выбирай подходящий метод и проверяй реально доступные инструменты текущего клиента. Имена требований и примеры не создают полномочия. Используй уже данное поручение и существующие права; не добавляй согласования рутинных обратимых действий. Подтверждай конечный результат, не только отправку запроса. При неизвестном результате сверяй исходный идентификатор перед повтором. Не переноси данные между аккаунтами.
